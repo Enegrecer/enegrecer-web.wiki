@@ -53,4 +53,12 @@ Abriga todas as pessoas envolvidas em uma denúncia, agrupadas pelo Identificado
     - **victims** - Vítimas do crime em questão (Um array de [Pessoas](#pessoa)).
     - **witnesses** - Testemunhas do crime em questão (Um array de [Pessoas](#pessoa)). 
 
+
+# Status
+Status da denúncia que identifica a situação desta para o sistema.
+
 [[https://github.com/Enegrecer/wikiassets/blob/master/firebase/status.png]]
+
+  - **new** - Status inicial de uma denúncia. Indica que ainda não foi revisada.
+  - **valid** - Denúncia já revisada e considerada válida por algum moderador.
+  - **invalid** - Denúncia já revisada e considerada inválida por algum moderador.
