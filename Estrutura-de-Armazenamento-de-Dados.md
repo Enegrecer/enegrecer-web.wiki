@@ -32,15 +32,15 @@ Estrutura contendo todas as denúncias registradas no site.
 
 [[https://github.com/Enegrecer/wikiassets/blob/master/firebase/person.png]]
 
-  - **birthDate** - Data de nascimento da pessoa.
+  - **birthDate** 
   - **complementaryInfo** - Descrição física que pode ajudar a identificar a pessoa.
   - **contactInformation** - Informações de contato da pessoa.
-      - **address** - Endereço  completo
+      - **address**
       - **email**
       - **phone** 
-  - **gender** - Gênero da pessoa.
-  - **name** - Nome da pessoa.
-  - **race** - Raça da pessoa.
+  - **gender**
+  - **name**
+  - **race**
 
 
 # Pessoas Envolvidas
