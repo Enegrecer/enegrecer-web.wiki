@@ -10,7 +10,7 @@ Estrutura contendo todas as denúncias registradas no site.
 
 [[https://github.com/Enegrecer/wikiassets/blob/master/firebase/complaints.png]]
 
-### - Detalhamento de _**complaints**_
+### - _**complaints**_
   - **as345lkjad** - Identificador gerado pelo firebase ao inserir uma denúncia.
     - **categoryId** - Categoria em que a denúncia se enquadra, dentre as especificadas na estrutura acima de Categorias.
     - **createdAt** - Data e hora da criação da denúncia.
@@ -28,8 +28,29 @@ Estrutura contendo todas as denúncias registradas no site.
     - **report** - Relato livre do crime informado pelo usuário.
     - **statusId** - Status em que a denúncia se enquadra, dentre as especificadas na estrutura abaixo de Status. 
 
-***
+# Pessoa
 
 [[https://github.com/Enegrecer/wikiassets/blob/master/firebase/person.png]]
+
+  - **birthDate** - Data de nascimento da pessoa.
+  - **complementaryInfo** - Descrição física que pode ajudar a identificar a pessoa.
+  - **contactInformation** - Informações de contato da pessoa.
+      - **address** - Endereço  completo
+      - **email**
+      - **phone** 
+  - **gender** - Gênero da pessoa.
+  - **name** - Nome da pessoa.
+  - **race** - Raça da pessoa.
+
+
+# Pessoas Envolvidas
+Abriga todas as pessoas envolvidas em uma denúncia, agrupadas pelo Identificador da denúncia. Separado da estrutura de denúncias para simplificar o mesmo.
+
 [[https://github.com/Enegrecer/wikiassets/blob/master/firebase/involvedPeople.png]]
+
+  - **as345lkjad** - Referencia do identificador de uma denúncia específica.
+    - **authors** - Autores do crime em questão (Um array de [Pessoas](#pessoa)).
+    - **victims** - Vítimas do crime em questão (Um array de [Pessoas](#pessoa)).
+    - **witnesses** - Testemunhas do crime em questão (Um array de [Pessoas](#pessoa)). 
+
 [[https://github.com/Enegrecer/wikiassets/blob/master/firebase/status.png]]
