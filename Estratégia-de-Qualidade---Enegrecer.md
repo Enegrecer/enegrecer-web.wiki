@@ -45,5 +45,29 @@ Código, commits e documentação sempre em português, os termos técnicos pode
 
 A estratégia para o que já está feito em inglês é: quando acontecer de dar manutenção, as coisas devem ser alteradas para português.
 
+#Testes
+## Testes estáticos
+O desenvolvimento deve acontecer praticando TDD, por isso, a importância da descrição deste tipo de teste.
 
+Testes de "caixa-branca", que se tem acesso ao código fonte e que não precisam executar a aplicação para serem executados.
 
+### Estágio(s) de Teste
+- Teste Unitário
+  - Tipo  
+     - Estrutural/Caixa Branca 
+     - Funcional
+  - Implementação
+     - Automático
+  - Objetivo
+     - Validar a menor parte de um sistema de forma isolada, para garantir que funcione exatamente como é esperado.
+     - Buscar por práticas ruins, erros de sintaxe e falhas de segurança.
+ 
+
+- Testes integração entre componentes
+  - Tipo  
+     - Estrutural/Caixa Branca 
+     - Funcional
+  - Implementação
+     - Automático
+  - Objetivo
+     - Validam se comunicação entre dois ou mais componentes está funcionando corretamente. Usaremos a abordagem de containers, para garantir que a integração entre eles funcione exatamente como é esperado.
