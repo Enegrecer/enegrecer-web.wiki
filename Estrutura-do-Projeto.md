@@ -1,4 +1,3 @@
-## Estrutura de pastas
 Direto da raiz do projeto possuímos as pastas **public** e **src**
 
 - **public** - Contém os arquivos estáticos que serão servidos junto com o que for gerado pelo build
