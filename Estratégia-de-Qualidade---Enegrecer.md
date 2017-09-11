@@ -45,7 +45,7 @@ Código, commits e documentação sempre em português, os termos técnicos pode
 
 A estratégia para o que já está feito em inglês é: quando acontecer de dar manutenção, as coisas devem ser alteradas para português.
 
-#Testes
+# Testes
 ## Testes estáticos
 O desenvolvimento deve acontecer praticando TDD, por isso, a importância da descrição deste tipo de teste.
 
