@@ -71,3 +71,102 @@ Testes de "caixa-branca", que se tem acesso ao código fonte e que não precisam
      - Automático
   - Objetivo
      - Validam se comunicação entre dois ou mais componentes está funcionando corretamente. Usaremos a abordagem de containers, para garantir que a integração entre eles funcione exatamente como é esperado.
+
+### Ferramentas utilizadas 
+- Estlint:
+  - Define o padrão de desenvolvimento de código, com regras que devem ser seguidas na escrita;
+  - As regras são validadas a cada PR..?
+- Jester e Enzyme:
+  - Jest como framework de testes para JS e Enzyme para auxiliar nos testes em componentes React;
+- Codeclimate:
+  - Avalia a cobertura de testes em relação ao código fonte escrito e existente.
+
+## Testes dinamicos
+
+Testes de "caixa-preta", onde não se tem acesso ao código fonte e a aplicação precisa ser executada para que a validação aconteça.
+
+### Estágio(s) de Teste
+- Teste de Sistema
+  - Tipo  
+     - Exploratório 
+     - Funcional
+  - Implementação
+     - Manual
+  - Objetivo
+     - Acontecem na camada da interface de usuário e normalmente envolvem todas as camadas da aplicação testada para validar um cenário de negócio.
+     - Realizar testes exploratórios visando identificar possíveis problemas nas implementações (ou até mesmo nas definições) antes da liberação. Deve ser validada a funcionalidade como um todo, seus critérios de aceite e se fazem sentido junto com o resto da aplicação, então, deve ser validado padrão de navegação, comportamentos, identidade visual, etc.
+
+- Teste de Aceitação (Homologação)
+  - Tipo
+    - Funcional
+  - Implementação
+    - Manual
+
+Vale formalizar que não serão validadas as ferramentas, bibliotecas e APIs de terceiros que o projeto utiliza, como por exemplo, componente de mapa. 
+
+Quanto a testes funcionais, por enquanto, serão realizados no ambiente de dev devido a minimização de ambientes, mas, vale lembrar que assim que possível a criação de um segundo ambiente, estes testes devem ser rodados neste outro ambiente mais confiável. Deve-se considerar a inclusão no pipeline do CI. ;)
+
+# Política para inclusão de frameworks, ferramentas, bibliotecas e APIs de terceiros no projeto
+
+Antes de escolher, avaliar:
+
+- Popularidade;
+  - Está sendo utilizada pela comunidade? 
+  - Há vários downloads por dia?
+- É ativo? Pense na continuidade do projeto e atividade da comunidade envolvida:
+  - Tem recebido commits, o projeto tem movimento..? 
+  - Os devs estão apoiando?
+  - Há bastante gente envolvida?
+- Maturidade;
+  - Há muitas issues?
+  - Há quanto tempo existe? 
+  - E o quão robusta é a solução?
+  - Quais são os limites?
+    - Podemos lidar com eles?
+- Documentação; 
+  - O projeto tem uma documentação razoável para instalação, configuração e resolução de problemas?
+- Faz uso de boas práticas?
+
+## Dicas
+
+Pergunte-se: qual é a melhor biblioteca para este problema em específico, e não simplesmente "qual é a melhor???", pense em:
+- Qual o grau de correspondência entre a biblioteca e o problema que temos que resolver;
+- Quão frequentes são as versões, ou os commits...
+
+Tente compreender o que é só "hype"(moda) e o que realmente é bom e funciona! E cuidado com o que se lê na internê!
+ 
+Tentar evitar curiosidade, amor ou capricho, tentar ter argumentos embasados e não de valor "emocional" somente, evite trazer coisas por:
+- Já usei e amey!
+- O Facebook usa e é lindo!
+- Todos mundo está usando.
+Tente manter o foco em argumentos tecnicos! <3
+ 
+E por fim:
+Simplicidade e necessidade! E ah! Abandone anseios pessoais! <3
+
+# Ambientes
+No desenvolvimento do MVP, só haverá um ambiente, que suporta desenvolvimento, testes e aceitação. Também será o ambiente de demonstração para o P.O/coletivo.
+
+A decisão acima tem o intuito de simplificar a criação e manutenção de ambientes, já que, não há nada em produção ainda. 
+
+Quando acontecer a entrega do MVP, esta decisão deve ser repensada, levando em consideração a forma de trabalho do Firebase, que não permite replicar ambientes.
+
+# Arquitetura do Projeto
+## Camadas
+- Back: firebase, que contem DB, auth e hosting;
+- Front: react e redux (este, gerenciando estados da aplicação);
+- Ligação entre front e back: redux saga.
+
+## Mobile
+- Para o MVP, não serão desenvolvidos aplicativos mobile, porém, deve ser possível utilizar a aplicação a partir de um device mobile, mesmo que com usabilidade falha. 
+
+# Comunicação e controle de tarefas
+Waffle para controle de tarefas, estórias, etc.
+
+Gitter para comunicação, integra com Github e Travis, que são ferramentas que usamos.
+
+Qualquer artefato envolvido no projeto deve ir para o Github.
+
+
+
+
