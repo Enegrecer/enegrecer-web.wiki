@@ -1,5 +1,3 @@
-# Abordagem Preventiva
-
 Desenvolvimento praticando TDD, todas as estórias devem contem no checklist um item sobre testes unitários cobrindo todo novo código fonte existente.
 
 Envolver QAs desde o início do processo de desenvolvimento e trabalhando em par, na escrita das estórias, nas decisões técnicas e no desenvolvimento.
