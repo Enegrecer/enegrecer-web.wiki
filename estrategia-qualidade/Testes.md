@@ -1,4 +1,3 @@
-# Testes
 ## Testes estáticos
 O desenvolvimento deve acontecer praticando TDD, por isso, a importância da descrição deste tipo de teste.
 
