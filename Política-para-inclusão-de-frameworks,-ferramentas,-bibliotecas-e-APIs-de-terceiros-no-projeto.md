@@ -1,5 +1,3 @@
-# Política para inclusão de frameworks, ferramentas, bibliotecas e APIs de terceiros no projeto
-
 Antes de escolher, avaliar:
 
 - Popularidade;
