@@ -1,14 +1,14 @@
 - Contexto de Denúncias
   - Denúncia
-    - Identificador
-    - Denunciante 
-    - Vítima
-    - Agressor
-    - Testemunha
-    - Local
+    - Identificador 
+    - Denunciante **(Pessoa)**
+    - Vítima **(Pessoa)**
+    - Agressor **(Pessoa)**
+    - Testemunha **(Pessoa)**
+    - Local **(Local)**
     - Detalhamento
     - Data/Hora do ocorrido
-    - Informações Legais
+    - Informações Legais **(Informações Legais)**
     - Status
     - Categoria    
   - Pessoa
