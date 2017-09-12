@@ -1,0 +1,18 @@
+# Índice
+
+- [Home](https://github.com/Enegrecer/enegrecer-web/wiki)
+- [Estratégia de Qualidade](https://github.com/Enegrecer/enegrecer-web/wiki/Estrat%C3%A9gia-de-Qualidade)
+  - [Abordagem Preventiva](https://github.com/Enegrecer/enegrecer-web/wiki/Abordagem-Preventiva)
+    - [Fluxo de qualidade](https://github.com/Enegrecer/enegrecer-web/wiki/Abordagem-Preventiva#fluxo-de-qualidade)	
+  - [Controle de fontes e integração](https://github.com/Enegrecer/enegrecer-web/wiki/Controle-de-Fontes-e-Integra%C3%A7%C3%A3o)	
+  - [Linguagem e idioma](https://github.com/Enegrecer/enegrecer-web/wiki/Linguagem-e-Idioma)	
+  - [Testes](https://github.com/Enegrecer/enegrecer-web/wiki/Testes)
+    - [Testes estáticos](https://github.com/Enegrecer/enegrecer-web/wiki/Testes#testes-est%C3%A1ticos)	
+    - [Testes dinâmicos](https://github.com/Enegrecer/enegrecer-web/wiki/Testes#testes-dinamicos)	
+  - [Política para inclusão de frameworks, ferramentas, bibliotecas e APIs de terceiros no projeto](https://github.com/Enegrecer/enegrecer-web/wiki/Pol%C3%ADtica-para-Inclus%C3%A3o)	
+    - [Dicas](https://github.com/Enegrecer/enegrecer-web/wiki/Pol%C3%ADtica-para-Inclus%C3%A3o#dicas)
+  - [Ambientes](https://github.com/Enegrecer/enegrecer-web/wiki/Ambientes)	
+  - [Arquitetura do Projeto](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto)
+    - [Camadas](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto#camadas)	
+    - [Mobile](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto#mobile)	
+  - [Comunicação e controle de tarefas](https://github.com/Enegrecer/enegrecer-web/wiki/Comunica%C3%A7%C3%A3o-e-Controle-de-Tarefas)
