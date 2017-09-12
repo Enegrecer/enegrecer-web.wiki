@@ -16,3 +16,5 @@
     - [Camadas](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto#camadas)	
     - [Mobile](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto#mobile)	
   - [Comunicação e controle de tarefas](https://github.com/Enegrecer/enegrecer-web/wiki/Comunica%C3%A7%C3%A3o-e-Controle-de-Tarefas)
+- [Estrutura de Armazenamento](https://github.com/Enegrecer/enegrecer-web/wiki/Estrutura-de-Armazenamento-de-Dados)
+- [Estrutura do Projeto](https://github.com/Enegrecer/enegrecer-web/wiki/Estrutura-do-Projeto)
