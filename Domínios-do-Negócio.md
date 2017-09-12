@@ -11,7 +11,7 @@
     - Informações Legais **(Informações Legais)***
     - Status
     - Categoria    
-  - Pessoa
+  - **Pessoa**
     - Identificador
     - Gênero
     - Data de Nascimento
@@ -19,7 +19,7 @@
     - Informação Complementar
     - Contato
     - Tipo
-  - Informações Legais
+  - **Informações Legais**
     - Número BO
     - Categoria Crime BO
     - Número Processo
@@ -28,7 +28,7 @@
     - E-mail
     - Endereço
     - Telefone
-  - Local
+  - **Local**
     - Longitude
     - Latitude
     - Endereço
