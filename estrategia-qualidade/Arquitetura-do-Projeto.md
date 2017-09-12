@@ -1,4 +1,3 @@
-# Arquitetura do Projeto
 ## Camadas
 - Back: firebase, que contem DB, auth e hosting;
 - Front: react e redux (este, gerenciando estados da aplicação);
