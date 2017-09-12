@@ -1,0 +1,34 @@
+- Contexto de Denúncias
+  - Denúncia
+    - Identificador
+    - Denunciante 
+    - Vítima
+    - Agressor
+    - Testemunha
+    - Local
+    - Detalhamento
+    - Data/Hora do ocorrido
+    - Informações Legais
+    - Status
+    - Categoria    
+  - Pessoa
+    - Identificador
+    - Gênero
+    - Data de Nascimento
+    - Raça
+    - Informação Complementar
+    - Contato
+    - Tipo
+  - Informações Legais
+    - Número BO
+    - Categoria Crime BO
+    - Número Processo
+    - Orgão
+  - Contato
+    - E-mail
+    - Endereço
+    - Telefone
+  - Local
+    - Longitude
+    - Latitude
+    - Endereço
