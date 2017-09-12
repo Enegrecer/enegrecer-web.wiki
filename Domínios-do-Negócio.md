@@ -1,14 +1,14 @@
 - Contexto de Denúncias
   - Denúncia
     - Identificador 
-    - Denunciante **(Pessoa)**
-    - Vítima **(Pessoa)**
-    - Agressor **(Pessoa)**
-    - Testemunha **(Pessoa)**
-    - Local **(Local)**
+    - Denunciante **(Pessoa)***
+    - Vítima **(Pessoa)***
+    - Agressor **(Pessoa)***
+    - Testemunha **(Pessoa)***
+    - Local **(Local)***
     - Detalhamento
     - Data/Hora do ocorrido
-    - Informações Legais **(Informações Legais)**
+    - Informações Legais **(Informações Legais)***
     - Status
     - Categoria    
   - Pessoa
@@ -32,3 +32,5 @@
     - Longitude
     - Latitude
     - Endereço
+
+*Chave Estrangeira  
