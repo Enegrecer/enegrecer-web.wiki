@@ -1,0 +1,7 @@
+- Perguntas (Auto-classificação da denúncia)
+- Dados obrigatórios para cadastro do usuário
+- Termo de Uso do site
+- Páginas de informação (o que é...?, dados de contato, etc)
+- Próximos Passos (por tipo de denúncia)
+- Infraestrutura (servidores, domínio, e-mail e API de mapas)
+- Demos

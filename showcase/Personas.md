@@ -1,0 +1,131 @@
+## Joana Informada ("A verdade seja dita!")
+- Perfil
+  - 26 anos
+  - Estudante de Publicidade
+  - Negra
+  - Classe Média
+  - Mora no Nova Suíssa em BH
+  - Solteira
+- Hábitos
+  - Mora com a família (Mãe, Pai e 2 irmãos)
+  - Estuda à noite e faz estágio numa agência de publicidade na Savassi
+  - Acorda cedo, vai trabalhar de ônibus
+  - Gosta de sair com pessoas mais próximas nos finais de semana
+  - Gosta de Rock
+  - Ama tatuagens
+  - Não vive sem seu celular  
+  - Posta suas atividades no Twitter
+- Desejos e Frustrações
+  - Sofreu preconceito e não conseguiu registrar
+  - Deseja trabalhar em uma grande empresa de publicidade
+  - Deseja um mundo mais justos e sem preconceitos
+
+## Júlio Enegrecer ("Trabalhar duro para fazer a diferença!")
+- Perfil
+  - 30 anos
+  - Administrador pertencente ao Coletivo
+  - Negro
+  - Superior em curso
+  - Ativistas em causas raciais
+  - Futuro Advogado
+  - Solteiro
+  - Mora em Belo Horizonte
+- Hábitos
+  - Usa a maior parte do seu tempo livre em trabalhos do Coletivo Enegrecer
+  - Usa computadores para acesso à Internet e trabalhos da faculdade mas não é um usuário avançado
+  - Usa celular no dia-a-dia para se comunicar
+  - Utiliza Facebook e WhatsApp
+  - É politizado e participa ativamente em movimentações do PT
+  - Viaja com frequência a trabalho
+  - Faz estágio em um escritório de Advocacia
+- Desejos e Frustrações
+  - Sonha com uma sociedade justa onde negros tenham mais oportunidades
+  - Sonha com o dia onde a cor da sua pele não fará diferença em sua vida
+  - Deseja atuar advogando em favor de causas raciais
+  - Se sente impotente quando não consegue apoio político
+
+## Cláudia Justiceira ("Tá errado? Denuncie!")
+- Perfil
+  - 65 anos
+  - Aposentada
+  - Ensino Fundamental Completo
+  - Mora em Recife
+  - Viúva
+  - Tem três filhos e 1 deles mora com ela
+- Hábitos
+  - Gosta de ouvir música no rádio
+  - Não usa muito o computador que tem por ter medo
+  - Possui um celular não "smart"
+  - É conhecida em seu bairro por ser a justiceira
+  - Toda vez que presencia algo errado, liga para a polícia
+  - É muito conhecida em seu bairro, conversa e conhece todo mundo que mora próximo à sua casa
+  - Conhece um vereador  
+- Desejos e Frustrações
+  - Gostaria que existisse uma forma de dar mais visibilidade para as coisas que acontecem de errado em seu bairro
+  - Também tem o desejo de estar mais próxima de seus filhos e por isso se esforça a usar o computador para se comunicar mais com eles
+
+## Maria Rosa Curiosa ("Só se vive uma vez!")
+- Perfil
+  - 12 anos
+  - Mulher
+  - Branca
+  - Estudante do Sétimo Ano
+  - Estuda no Colégio Marista
+  - Mora no Lourdes
+- Hábitos
+  - Acorda às 7h da manhã para ir para escola
+  - Gosta de ir ao cinema no Pátio Savassi
+  - Gosta de K-Pop e acompanha canais no YouTube
+  - No último aniversário, ganhou de presente uma viagem para Disney
+- Desejos e Frustrações
+  - Não poder dormir na casa das amigas
+  - Não poder namorar antes dos 15 anos
+  - Tirar total no trabalho da escola sobre racismo no Brasil
+  - Ir a um show da banda 2 Boys, uma banda de K-Pop
+
+## Zé Vida Mansa ("O mundo está ficando cada vez mais chato!"")
+- Perfil
+  - 20 anos
+  - Homem
+  - Branco
+  - Hétero
+  - Classe Média
+  - Estudante de Engenharia na PUC-MG
+  - Solteiro Convicto
+- Hábitos
+  - Fica horas em frente ao computador ou jogando vídeo-game
+  - Gosta de sair com os amigos pra "pegar mulher" e beber
+  - Cuida com muito cuidado do carro que ganhou do pai quando fez 18 anos
+  - Acredita da meritocracia
+  - Estudou a vida toda nos melhores colégios de BH
+  - Não gosta de discutir sobre racismo e acha uma chatice não poder zoar as pessoas e um exagero não quando alguém não gosta de ser chamado de "macaco"
+  - Usa o anonimato da Internet para trollar a galera cata que luta contra racismo, machismo, etc
+- Desejos e Frustrações
+  - Não pode fazer as piadas que quiser
+  - Acha que o principal culpado de ele não ter passado na Federal é o sistema de cotas
+  - Sonha em administrar a empresa do pai quando se formar
+  - Deseja viajar a vários países do mundo
+  - Tem a meta de conhecer 30 países até os 30 anos
+  - Hoje ele já conhece 12 países
+
+## Dora Vereadora ("Fora Temer!")
+- Perfil
+  - 50 anos
+  - Mora em Capoão Redondo, SP
+  - Casa
+  - Tem três filhos
+  - Ensino superior em Ciências Públicas
+  - Filiada do PSOL
+- Hábitos
+  - Trabalha na Câmara
+  - Começa o expediente às 10h
+  - Vai trabalhar de carro
+  - Luta por políticas de inclusão
+  - Frequenta encontros do Coletivo Enegrecer
+  - Propõe iniciativas na câmara sobre racismo
+  - Tem um site expor o que acontece na Câmara
+- Desejos e Frustrações
+  - Não ter voz na Câmara dos Vereadores
+  - Não tem dados para corroborar suas argumentações relacionadas a políticas públicas quando o assunto é racismo
+  - Deseja ser presidente do Brasil
+  - Deseja uma nação sem diferenças
