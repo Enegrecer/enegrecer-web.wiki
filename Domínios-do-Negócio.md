@@ -20,7 +20,12 @@
     - Identificador
     - Gênero
     - Data de Nascimento
-    - Raça
+    - Raça/Cor
+      - Preta
+      - Parda
+      - Branca
+      - Indígena
+      - Amarelo
     - Informação Complementar
     - Contato
     - Tipo
