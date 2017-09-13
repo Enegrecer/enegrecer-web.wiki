@@ -10,7 +10,12 @@
     - Data/Hora do ocorrido
     - Informações Legais **(Informações Legais)***
     - Status
-    - Categoria    
+      - Nova
+      - Inválida
+      - Válida
+    - Categoria 
+      - Injúria Racial
+      - Racismo   
   - **Pessoa**
     - Identificador
     - Gênero
