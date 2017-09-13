@@ -3,6 +3,6 @@
 - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
 - [Funcionalidades](https://github.com/Enegrecer/enegrecer-web/wiki/Funcionalidades)
 - [Revisão Negócio/Técnica](https://github.com/Enegrecer/enegrecer-web/wiki/Revis%C3%A3o-Neg%C3%B3cio-e-T%C3%A9cnica)
-- [Sequenciador de Funcionalidades](https://github.com/Enegrecer/enegrecer-web/wiki/Sequenciador-de-Funcionalidades)
+- [Roteiro de criação](https://github.com/Enegrecer/enegrecer-web/wiki/Sequenciador-de-Funcionalidades)
 - [Dúvidas](https://github.com/Enegrecer/enegrecer-web/wiki/D%C3%BAvidas)
 - [Custos](https://github.com/Enegrecer/enegrecer-web/wiki/Custos)
