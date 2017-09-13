@@ -1,9 +1,3 @@
-- Regra 1: Uma linha deve conter um máximo de 3 funcionalidades.
-- Regra 2: Uma linha não pode conter mais de uma funcionalidade vermelha (com incerteza grande).
-- Regra 3: Cada linha deve conter ao menos uma funcionalidade verde (incerteza baixa).
-- Regra 4: O somatório do esforço das funcionalidades não pode ser mais do que 5 Es.
-- Regra 5: O somatório do valor das funcionalidades deve ser no mínimo 4 $s.
-
 # MVP1
 - Onda 1
   - Criar denúncia
