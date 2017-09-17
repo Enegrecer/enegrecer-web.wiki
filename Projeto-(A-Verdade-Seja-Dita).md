@@ -1,8 +1,0 @@
-- [Visão](https://github.com/Enegrecer/enegrecer-web/wiki/Vis%C3%A3o)
-- [O Produto](https://github.com/Enegrecer/enegrecer-web/wiki/O-Produto)
-- [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
-- [Funcionalidades](https://github.com/Enegrecer/enegrecer-web/wiki/Funcionalidades)
-- [Revisão Negócio/Técnica](https://github.com/Enegrecer/enegrecer-web/wiki/Revis%C3%A3o-Neg%C3%B3cio-e-T%C3%A9cnica)
-- [Roteiro de criação](https://github.com/Enegrecer/enegrecer-web/wiki/Roteiro-de-Cria%C3%A7%C3%A3o)
-- [Dúvidas](https://github.com/Enegrecer/enegrecer-web/wiki/D%C3%BAvidas)
-- [Custos](https://github.com/Enegrecer/enegrecer-web/wiki/Custos)
