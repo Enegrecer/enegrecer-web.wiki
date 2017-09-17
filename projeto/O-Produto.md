@@ -10,7 +10,6 @@
 - Um canal de denúncia oficial (integração com PM, MP, etc);
 - Um site de registro de racismo geral;
 - Um app mobile;
-- Um produto da TW;
 - O portal oficial do coletivo;
 - Uma ferramenta governamental.
 
