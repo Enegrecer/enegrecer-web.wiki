@@ -17,7 +17,6 @@ Conteúdo da nossa Wiki:
     - [Testes estáticos](https://github.com/Enegrecer/enegrecer-web/wiki/Testes#testes-est%C3%A1ticos)
     - [Testes dinâmicos](https://github.com/Enegrecer/enegrecer-web/wiki/Testes#testes-dinamicos)
   - [Recomendações para inclusão de frameworks, ferramentas, bibliotecas e APIs de terceiros no projeto](https://github.com/Enegrecer/enegrecer-web/wiki/Pol%C3%ADtica-para-Inclus%C3%A3o)
-    - [Dicas](https://github.com/Enegrecer/enegrecer-web/wiki/Pol%C3%ADtica-para-Inclus%C3%A3o#dicas)
   - [Ambientes](https://github.com/Enegrecer/enegrecer-web/wiki/Ambientes)
   - [Arquitetura do Projeto](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto)
     - [Camadas](https://github.com/Enegrecer/enegrecer-web/wiki/Arquitetura-do-Projeto#camadas)
