@@ -36,5 +36,7 @@ Conteúdo da nossa Wiki:
       - [Login](https://github.com/Enegrecer/enegrecer-web/wiki/Login)
       - [Registrar Denúncia](https://github.com/Enegrecer/enegrecer-web/wiki/)
       - [Próximos Passos](https://github.com/Enegrecer/enegrecer-web/wiki/)
+      - [Mapa de Calor](https://github.com/Enegrecer/enegrecer-web/wiki/)
+      - [Área Administrativa](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Testes](https://github.com/Enegrecer/enegrecer-web/wiki/Testes)
 
