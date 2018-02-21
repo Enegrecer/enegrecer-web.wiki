@@ -25,7 +25,7 @@
 - Denúncias de usuários identificados;
 - Denuncias por terceiros;
 - Upload de fotos e vídeos como prova;
-- Sugestão de "próximos passos"por denúncia.
+- Sugestão de "próximos passos" por denúncia.
 
 ## Não Faz...
 - Não gera políticas públicas;
