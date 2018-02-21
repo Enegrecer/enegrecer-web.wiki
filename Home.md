@@ -32,9 +32,9 @@ Conteúdo da nossa Wiki:
     - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
     - [Features](https://github.com/Enegrecer/enegrecer-web/wiki/Features)
-      - [Home] (https://github.com/Enegrecer/enegrecer-web/wiki/Home)
-      - [Login] (https://github.com/Enegrecer/enegrecer-web/wiki/Login)
-      - [Registrar Denúncia] (https://github.com/Enegrecer/enegrecer-web/wiki/)
-      - [Próximos Passos] (https://github.com/Enegrecer/enegrecer-web/wiki/)
+      - [Home](https://github.com/Enegrecer/enegrecer-web/wiki/Home)
+      - [Login](https://github.com/Enegrecer/enegrecer-web/wiki/Login)
+      - [Registrar Denúncia](https://github.com/Enegrecer/enegrecer-web/wiki/)
+      - [Próximos Passos](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Testes](https://github.com/Enegrecer/enegrecer-web/wiki/Testes)
 
