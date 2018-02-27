@@ -1,1 +1,1 @@
-MApa de calor
+O mapa de calor servirá como um sinalizador das áreas onde acontecem casos de racismo. A partir dele o Coletivo Enegrecer consegue ter uma visão das áreas mais críticas.
