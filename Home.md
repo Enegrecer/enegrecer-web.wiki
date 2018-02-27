@@ -28,7 +28,7 @@ Conteúdo da nossa Wiki:
     - [Requisitos de Negócio](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Neg%C3%B3cio)
     - [Requisitos de Stakeholders](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Stakeholders)
     - [Requisitos Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-Funcionais)
-    - [Requisitos Não-Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/)
+    - [Requisitos Não-Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-N%C3%A3o-Funcionais)
     - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
     - [Features](https://github.com/Enegrecer/enegrecer-web/wiki/Features)
