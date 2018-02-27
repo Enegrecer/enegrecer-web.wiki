@@ -1,11 +1,5 @@
 # Requisitos de Transição
 
+Descrevem as capacidades que a solução deve possuir e as condições que a solução deve atender para facilitar a transição do estado atual para o estado futuro, mas que não serão mais necessárias quando a mudança estiver completa. Eles são diferentes de outros tipos de requisitos porque são de natureza temporária. Requisitos de transição endereçam tópicos como conversão de dados, treinamento, e continuidade de negócio.
 
-
-describe the capabilities that the solution must have and the conditions the solution must meet to facilitate transition from the current state to the future state, but which are not needed once the change is complete. They are differentiated from other requirements types because they are of a temporary nature. Transition requirements address topics such as data conversion, training, and business continuity
-
-IIBA Global Business
-Analysis Core Standard
-A Companion to
-A Guide to the Business Analysis Body of Knowledge® (BABOK® Guide)
-Version 3
+IIBA Global Business - Analysis Core Standard: A Companion to A Guide to the Business Analysis Body of Knowledge® (BABOK® Guide) Version 3
