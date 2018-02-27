@@ -1,4 +1,4 @@
-A ideia é que após finalizar/concluir/enviar a denúncia, a pessoa denunciante veja também informações que a ajude a entender se existe algo mais a ser feito a título judicial, registrar ocorrência policial, recorrer ao Ministério Público, etc.
+Após finalizar/concluir/enviar a denúncia, a pessoa denunciante veja também informações que a ajude a entender se existe algo mais a ser feito a título judicial, registrar ocorrência policial, recorrer ao Ministério Público, etc.
 
 Também deverá ser exibida uma mensagem de confirmação do registro da denúncia e um agradecimento. É uma regra que fica pronta para informar quais são os próximos passo após fazer uma denúncia no site. Ainda não sabemos quais são as situações, precisamos levantar com Jonathan, do Enegrecer.
 
