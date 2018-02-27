@@ -38,6 +38,5 @@ Conteúdo da nossa Wiki:
          - [Testemunha](https://github.com/Enegrecer/enegrecer-web/wiki/)
       - [Próximos Passos](https://github.com/Enegrecer/enegrecer-web/wiki/Pr%C3%B3ximos-Passos)
       - [Mapa de Calor](https://github.com/Enegrecer/enegrecer-web/wiki/Mapa-de-Calor)
-      - [Área Administrativa](https://github.com/Enegrecer/enegrecer-web/wiki/)
-    - [Testes](https://github.com/Enegrecer/enegrecer-web/wiki/Testes)
+      - [Área Administrativa](https://github.com/Enegrecer/enegrecer-web/wiki/) 
 
