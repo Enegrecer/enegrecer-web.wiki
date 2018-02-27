@@ -33,7 +33,7 @@ Conteúdo da nossa Wiki:
     - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
     - [Features](https://github.com/Enegrecer/enegrecer-web/wiki/Features)
       - [Home](https://github.com/Enegrecer/enegrecer-web/wiki/Home) 
-      - [Registrar Denúncia](https://github.com/Enegrecer/enegrecer-web/wiki/)
+      - [Registrar Denúncia](https://github.com/Enegrecer/enegrecer-web/wiki/Registrar-Den%C3%BAncia)
          - [Vítima](https://github.com/Enegrecer/enegrecer-web/wiki/)
          - [Testemunha](https://github.com/Enegrecer/enegrecer-web/wiki/)
       - [Próximos Passos](https://github.com/Enegrecer/enegrecer-web/wiki/Pr%C3%B3ximos-Passos)
