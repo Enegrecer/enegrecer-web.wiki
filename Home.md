@@ -29,7 +29,7 @@ Conteúdo da nossa Wiki:
     - [Requisitos de Stakeholders](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Stakeholders)
     - [Requisitos Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Requisitos Não-Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/)
-    - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Transi%C3%A7%C3%A3o)
+    - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
     - [Features](https://github.com/Enegrecer/enegrecer-web/wiki/Features)
       - [Home](https://github.com/Enegrecer/enegrecer-web/wiki/Home) 
@@ -37,7 +37,7 @@ Conteúdo da nossa Wiki:
          - [Vítima](https://github.com/Enegrecer/enegrecer-web/wiki/)
          - [Testemunha](https://github.com/Enegrecer/enegrecer-web/wiki/)
       - [Próximos Passos](https://github.com/Enegrecer/enegrecer-web/wiki/Pr%C3%B3ximos-Passos)
-      - [Mapa de Calor](https://github.com/Enegrecer/enegrecer-web/wiki/)
+      - [Mapa de Calor](https://github.com/Enegrecer/enegrecer-web/wiki/Mapa-de-Calor)
       - [Área Administrativa](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Testes](https://github.com/Enegrecer/enegrecer-web/wiki/Testes)
 
