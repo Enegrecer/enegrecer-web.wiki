@@ -29,7 +29,7 @@ Conteúdo da nossa Wiki:
     - [Requisitos de Stakeholders](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Stakeholders)
     - [Requisitos Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/)
     - [Requisitos Não-Funcionais](https://github.com/Enegrecer/enegrecer-web/wiki/)
-    - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/)
+    - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Transi%C3%A7%C3%A3o)
     - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
     - [Features](https://github.com/Enegrecer/enegrecer-web/wiki/Features)
       - [Home](https://github.com/Enegrecer/enegrecer-web/wiki/Home) 
