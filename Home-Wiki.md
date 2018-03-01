@@ -2,7 +2,7 @@ Bem vindo ao Enegrecer!
 
 Conteúdo da nossa Wiki:
 
-- [HOME](https://github.com/Enegrecer/enegrecer-web/wiki)
+- [Home Wiki](https://github.com/Enegrecer/enegrecer-web/wiki)
 - [O Projeto](https://github.com/Enegrecer/enegrecer-web/wiki/Projeto-(A-Verdade-Seja-Dita))
   - [Visão](https://github.com/Enegrecer/enegrecer-web/wiki/Vis%C3%A3o)
   - [O Produto](https://github.com/Enegrecer/enegrecer-web/wiki/O-Produto)
