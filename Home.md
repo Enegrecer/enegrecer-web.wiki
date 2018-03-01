@@ -32,7 +32,7 @@ Conteúdo da nossa Wiki:
     - [Requisitos de Transição](https://github.com/Enegrecer/enegrecer-web/wiki/Requisitos-de-Transi%C3%A7%C3%A3o)
     - [Personas](https://github.com/Enegrecer/enegrecer-web/wiki/Personas)
     - [Features](https://github.com/Enegrecer/enegrecer-web/wiki/Features)
-      - [Home](https://github.com/Enegrecer/enegrecer-web/wiki/Home) 
+      - [Home Enegrecer](https://github.com/Enegrecer/enegrecer-web/wiki/Home-Enegrecer) 
       - [Registrar Denúncia](https://github.com/Enegrecer/enegrecer-web/wiki/Registrar-Den%C3%BAncia)
          - [Vítima](https://github.com/Enegrecer/enegrecer-web/wiki/V%C3%ADtima)
          - [Testemunha](https://github.com/Enegrecer/enegrecer-web/wiki/)
