@@ -1,3 +1,13 @@
+Tenha em mente que:
+
+* O sistema deve permitir categorizar as denúncias por tipo;
+* O registro das denúncias não é o equivalente a um BO - Boletim de Ocorrência nem gera um processo legal. 
+* Os dados do denunciante não devem ser expostos.
+* O site não permite o registro de denúncias anônimas.
+* O site não realiza o acompanhamento jurídico das denúncias registradas.
+
+***
+
 Para registrar um relato de uma denúncia
 Como um denunciante
 Gostaria de conseguir registrar os detalhes do fato ocorrido
