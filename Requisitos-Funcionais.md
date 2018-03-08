@@ -7,12 +7,7 @@ IIBA Global Business - Analysis Core Standard: A Companion to A Guide to the Bus
 # Requisitos Funcionais
 
 1. Prover informações sobre crimes raciais; 
-2. Registrar denúncias: 
-* O sistema deve permitir categorizar as denúncias por tipo;
-* O registro das denúncias não é o equivalente a um BO - Boletim de Ocorrência nem gera um processo legal. 
-* Os dados do denunciante não devem ser expostos.
-* O site não permite o registro de denúncias anônimas.
-* O site não realiza o acompanhamento jurídico das denúncias registradas.
+2. [Registrar denúncias](https://github.com/Enegrecer/enegrecer-web/wiki/Registrar-Den%C3%BAncia): 
 3. Permitir o upload de votos e vídeos como prova do crime;
 4. Oferecer relatórios sobre denúncias de crimes registrados;
 5. Exibir um mapa de calor das denúncias;
