@@ -16,6 +16,6 @@ Fora do escopo
 
 # Requisitos de Negócio
 
-1. Permitir que vítimas ou outras pessoas possam registrar, da forma correta, denúncias de crimes raciais em um site
-2. O site coleta e organiza dados a partir das denúncias de crimes raciais contra negros para oferecer uma visão real do racismo em nosso país
-3. Com base nas informações obtidas, guiar ações e políticas antirracismo, mas não ser o agente gerador das mesmas.
+* RN-0001 :: Permitir que vítimas ou outras pessoas possam registrar, da forma correta, denúncias de crimes raciais em um site
+* RN-0002 :: O site coleta e organiza dados a partir das denúncias de crimes raciais contra negros para oferecer uma visão real do racismo em nosso país
+* RN-0003 :: Com base nas informações obtidas, guiar ações e políticas antirracismo, mas não ser o agente responsável sobre a construção das mesmas.
