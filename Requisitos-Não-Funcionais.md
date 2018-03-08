@@ -6,6 +6,6 @@ IIBA Global Business - Analysis Core Standard: A Companion to A Guide to the Bus
 
 # Requisitos Não-funcionais
 
-* [[RNF-0001]]. É um site responsivo
-* O código é Open Source
-* O registro não é para qualquer tipo de crime de racismo (apenas contra negros)
+* RNF-0001 :: É um site responsivo
+* RNF-0002 :: O código é Open Source
+* RNF-0003 :: O registro não é para qualquer tipo de crime de racismo (apenas contra negros)
