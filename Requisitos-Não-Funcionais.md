@@ -1,5 +1,11 @@
-Requisitos Não-Funcionais
-
-do not relate directly to the behaviour of functionality of the solution, but rather describe conditions under which a solution must remain effective or qualities that a solution must have.
+Requisitos Não-Funcionais não estão diretamente relacionados ao comportamento da funcionalidade da solução, porém descrevem condições sob as quais a solução deve permanecer efetiva ou qualidades que a solução deve ter.
 
 IIBA Global Business - Analysis Core Standard: A Companion to A Guide to the Business Analysis Body of Knowledge® (BABOK® Guide) Version 3
+
+***
+
+# Requisitos Não-funcionais
+
+1. É um site responsivo
+2. O código é Open Source
+3. O registro não é para qualquer tipo de crime de racismo (apenas contra negros)
